@@ -102,6 +102,7 @@ LIPS や @cosme などの口コミサイトは、他の人のレビューを探�
 - Active Storage（Cloudflare R2 / image_processing / libvips）
 - Resend（本番のメール送信）
 - Minitest / GitHub Actions
+- Sentry（本番のエラー監視）
 
 ## 使用技術の選定理由
 
@@ -116,6 +117,7 @@ LIPS や @cosme などの口コミサイトは、他の人のレビューを探�
 | omniauth-oauth2（LINE認証） | 既存の `omniauth-line` は長くメンテナンスされていないため、`omniauth-oauth2` を土台に独自のストラテジを作成。 |
 | Cloudflare R2 | 画像の保存先。無料枠が大きく、個人開発のコストを抑えられるため。 |
 | Minitest / GitHub Actions | Rails 標準で、設定が少なく済むため。プルリクエストごとにテストと Lint を自動で回してからマージ。 |
+| Sentry | 共有機能の追加により公開ページが増えるため、不具合にすぐに気づけるよう導入。 |
 
 ## ER図
 
