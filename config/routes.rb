@@ -11,6 +11,8 @@ Rails.application.routes.draw do
   get "terms", to: "static_pages#terms", as: :terms
   get "privacy", to: "static_pages#privacy", as: :privacy
   get "contact", to: "static_pages#contact", as: :contact
+  # Sentry の通知確認用（確認が済んだら消す）
+  get "sentry_test", to: "sentry_tests#show"
 
   # シェア用画面
   namespace :share do
