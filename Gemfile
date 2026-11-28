@@ -82,3 +82,7 @@ gem "kaminari"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 
 gem "omniauth-oauth2", "~> 1.9"
+
+# 本番のエラーを通知する
+gem "sentry-ruby"
+gem "sentry-rails"
