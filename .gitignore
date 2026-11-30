@@ -40,3 +40,6 @@
 
 # 手元用の設計メモ（GitHubには上げない）
 /docs/design-notes/
+
+# テストカバレッジの結果
+/coverage/
