@@ -71,6 +71,8 @@ group :test do
   gem "capybara"
   gem "minitest", "~> 5.25"
   gem "selenium-webdriver"
+  # テストカバレッジを測る
+  gem "simplecov", require: false
 end
 
 gem "tailwindcss-rails"
