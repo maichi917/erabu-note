@@ -101,7 +101,7 @@ LIPS や @cosme などの口コミサイトは、他の人のレビューを探�
 - Devise / omniauth-oauth2
 - Active Storage（Cloudflare R2 / image_processing / libvips）
 - Resend（本番のメール送信）
-- Minitest / GitHub Actions
+- Minitest / GitHub Actions / SimpleCov（テストカバレッジ 93.5%）
 - Sentry（本番のエラー監視）
 
 ## 使用技術の選定理由
