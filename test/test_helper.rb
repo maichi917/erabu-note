@@ -1,6 +1,5 @@
-# カバレッジを測る。アプリのコードより先に起動する必要があるので、一番上に置く
+# カバレッジを測る（設定は .simplecov）。bin/rails test では bin/rails で先に起動している
 require "simplecov"
-SimpleCov.start "rails"
 
 ENV["RAILS_ENV"] ||= "test"
 require_relative "../config/environment"
