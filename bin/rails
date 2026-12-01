@@ -1,6 +1,10 @@
 #!/usr/bin/env ruby
 APP_PATH = File.expand_path("../config/application", __dir__)
 require_relative "../config/boot"
-# テストのときは、アプリを読み込む前にカバレッジの計測を始める（設定は .simplecov）
-require "simplecov" if ARGV.any? { |arg| arg.start_with?("test") }
+# テストのときは、アプリを読み込む前にカバレッジの計測を始める
+# （test_helper.rb で始めると、起動時に読み込まれる lib/omniauth/strategies/line.rb を数えられない）
+if ARGV.any? { |arg| arg.start_with?("test") }
+  require "simplecov"
+  SimpleCov.start "rails"
+end
 require "rails/commands"

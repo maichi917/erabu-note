@@ -1,6 +1,3 @@
-# カバレッジを測る（設定は .simplecov）。bin/rails test では bin/rails で先に起動している
-require "simplecov"
-
 ENV["RAILS_ENV"] ||= "test"
 require_relative "../config/environment"
 require "rails/test_help"
